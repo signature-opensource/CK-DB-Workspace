@@ -7,6 +7,6 @@ namespace CK.IO.Workspace;
 /// Inherits the ambient <see cref="IWorkspacePart.CurrentWorkspaceId"/>: the current workspace
 /// is auto-stamped via the CRIS ambient-value mechanism (no need to set it manually).
 /// </summary>
-public interface ICommandWorkspace : ICommandPart, IWorkspacePart
+public partial interface ICommandWorkspace : ICommandPart, IWorkspacePart
 {
 }

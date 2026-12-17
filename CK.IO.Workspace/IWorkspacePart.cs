@@ -11,7 +11,7 @@ namespace CK.IO.Workspace;
 /// 0 is the sentinel "no workspace selected" value; validation rejects <c>&lt;= 0</c>.
 /// </para>
 /// </summary>
-public interface IWorkspacePart : ICrisPocoPart
+public partial interface IWorkspacePart : ICrisPocoPart
 {
     /// <summary>
     /// The current workspace identifier. Auto-stamped via the ambient mechanism.

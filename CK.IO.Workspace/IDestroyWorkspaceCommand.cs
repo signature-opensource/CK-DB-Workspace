@@ -8,7 +8,7 @@ namespace CK.IO.Workspace;
 /// The caller must be operating from a workspace where they have admin rights
 /// (ambient <c>WorkspaceId</c>).
 /// </summary>
-public interface IDestroyWorkspaceCommand : ICommand<ICrisBasicCommandResult>, ICommandWorkspace, ICommandCurrentCulture, ICommandAuthNormal
+public partial interface IDestroyWorkspaceCommand : ICommand<ICrisBasicCommandResult>, ICommandWorkspace, ICommandCurrentCulture, ICommandAuthNormal
 {
     public int WorkspaceId { get; set; }
     /// <summary>

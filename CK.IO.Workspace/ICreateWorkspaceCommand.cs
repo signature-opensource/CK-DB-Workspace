@@ -6,7 +6,7 @@ namespace CK.IO.Workspace;
 /// <summary>
 /// Creates a new Workspace. Restricted to Platform Administrators.
 /// </summary>
-public interface ICreateWorkspaceCommand : ICommand<ICreateWorkspaceCommandResult>, ICommandCurrentCulture, ICommandAuthNormal
+public partial interface ICreateWorkspaceCommand : ICommand<ICreateWorkspaceCommandResult>, ICommandCurrentCulture, ICommandAuthNormal
 {
     /// <summary>
     /// The name of the workspace to create. May be suffixed by " (n)" on the
@@ -18,7 +18,7 @@ public interface ICreateWorkspaceCommand : ICommand<ICreateWorkspaceCommandResul
 /// <summary>
 /// Result of <see cref="ICreateWorkspaceCommand"/>.
 /// </summary>
-public interface ICreateWorkspaceCommandResult : IStandardResultPart
+public partial interface ICreateWorkspaceCommandResult : IStandardResultPart
 {
     /// <summary>
     /// The new workspace identifier (matches the SQL output parameter <c>@WorkspaceIdResult</c>).

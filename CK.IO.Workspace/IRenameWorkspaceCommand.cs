@@ -8,7 +8,7 @@ namespace CK.IO.Workspace;
 /// Backed by <c>CK.sGroupGroupNameSet</c> on the workspace's Zone group: name uniqueness
 /// is enforced and the actual name (possibly suffixed " (n)") is returned in the result.
 /// </summary>
-public interface IRenameWorkspaceCommand : ICommand<IRenameWorkspaceCommandResult>, ICommandWorkspace, ICommandCurrentCulture, ICommandAuthNormal
+public partial interface IRenameWorkspaceCommand : ICommand<IRenameWorkspaceCommandResult>, ICommandWorkspace, ICommandCurrentCulture, ICommandAuthNormal
 {
     public int WorkspaceId { get; set; }
     /// <summary>
@@ -20,7 +20,7 @@ public interface IRenameWorkspaceCommand : ICommand<IRenameWorkspaceCommandResul
 /// <summary>
 /// Result of <see cref="IRenameWorkspaceCommand"/>.
 /// </summary>
-public interface IRenameWorkspaceCommandResult : IStandardResultPart
+public partial interface IRenameWorkspaceCommandResult : IStandardResultPart
 {
     /// <summary>
     /// The actual workspace name set (may have been suffixed " (n)" on clash).

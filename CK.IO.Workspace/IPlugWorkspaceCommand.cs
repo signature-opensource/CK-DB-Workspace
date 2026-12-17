@@ -7,7 +7,7 @@ namespace CK.IO.Workspace;
 /// Plugs a workspace to an existing zone. Creates the workspace's Administrators group.
 /// Idempotent: succeeds without effect when a workspace is already plugged to the zone.
 /// </summary>
-public interface IPlugWorkspaceCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthNormal
+public partial interface IPlugWorkspaceCommand : ICommand<ICrisBasicCommandResult>, ICommandCurrentCulture, ICommandAuthNormal
 {
     /// <summary>
     /// The identifier of the zone to plug.
