@@ -8,7 +8,7 @@ namespace CK.IO.Workspace;
 /// Filled server-side by <c>CrisWorkspaceService.GetWorkspaceAmbientValue</c> from
 /// the scoped <c>IWorkspaceContext</c>.
 /// </summary>
-public interface IWorkspaceAmbientValues : IAmbientValues
+public partial interface IWorkspaceAmbientValues : IAmbientValues
 {
     /// <summary>
     /// The current workspace identifier resolved by the endpoint. 0 means none.

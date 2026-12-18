@@ -2,7 +2,7 @@ using CK.Core;
 
 namespace CK.IO.UserProfile.Workspace;
 
-public interface IGroupInfos : IPoco
+public partial interface IGroupInfos : IPoco
 {
     public int GroupId { get; set; }
     public string GroupName { get; set; }
